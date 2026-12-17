@@ -1,36 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex">
-    <title>mudita.review</title>
-    <style>
-        body {
-            background: #eaeae6;
-            color: #242424;
-            font-family: Arial, sans-serif;
-            margin: 10vh 8vw;
-        }
-        h1 {
-            font-size: clamp(40px, 9vw, 100px);
-            letter-spacing: -0.06em;
-            margin-bottom: 20px;
-        }
-        hr {
-            border: 0;
-            border-top: 3px solid #242424;
-        }
-        p {
-            font-size: 18px;
-            line-height: 1.6;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>mudita.review</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    background: #eaeae6;
+    color: #242424;
+    font-family: Lato, Helvetica, Arial, sans-serif;
+    margin: 0;
+    text-shadow: 0 0 1.05px rgba(0,0,0,.35);
+}
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 36px 6vw;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid;
+    padding-bottom: 14px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+.masthead {
+    font-size: clamp(48px, 11vw, 144px);
+    font-weight: 900;
+    letter-spacing: -.075em;
+    line-height: 1;
+    margin: 24px 0;
+}
+.hero {
+    border-top: 6px solid;
+    border-bottom: 2px solid;
+    padding: 36px 0;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+}
+.kicker {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+h1 {
+    font-size: clamp(48px, 7vw, 96px);
+    line-height: .96;
+    letter-spacing: -.06em;
+    margin: 24px 0;
+}
+p {
+    font-size: 17px;
+    line-height: 1.65;
+}
+aside {
+    align-self: end;
+    border-top: 1px solid;
+    padding-top: 16px;
+}
+.byline {
+    font-weight: bold;
+    font-size: 14px;
+}
+.contents {
+    margin: 48px 0;
+}
+.chapter {
+    display: grid;
+    grid-template-columns: 65px 1fr 30px;
+    align-items: center;
+    border-top: 1px solid;
+    padding: 22px 0;
+}
+.chapter strong {
+    font-size: clamp(20px, 3vw, 32px);
+    letter-spacing: -.035em;
+}
+.number {
+    font-size: 14px;
+    font-weight: bold;
+}
+footer {
+    border-top: 4px solid;
+    padding: 20px 0;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+@media(max-width:650px) {
+    .hero { grid-template-columns: 1fr; }
+    header { font-size: 9px; }
+    .chapter { grid-template-columns: 40px 1fr 20px; }
+}
+</style>
 </head>
 <body>
-    <h1>mudita.review</h1>
-    <hr>
-    <p>An independent investigation into Mudita and the Kompakt.</p>
-    <p>Forthcoming.</p>
+<main>
+<header>
+<span>Independent consumer journalism</span>
+<span>Design preview / 2026</span>
+</header>
+
+<div class="masthead">mudita.review</div>
+
+<section class="hero">
+<div>
+<div class="kicker">An independent investigation</div>
+<h1>The Promise<br>of Less.</h1>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing
+elit. Integer vitae justo sed nulla consequat
+vestibulum. Suspendisse potenti.</p>
+<div class="byline">By Ally Darling</div>
+</div>
+<aside>
+<div class="kicker">The investigative record</div>
+<p>A documentary archive accompanying an independent
+examination of Mudita and the Kompakt.</p>
+<small>Publication forthcoming.</small>
+</aside>
+</section>
+
+<section class="contents">
+<div class="kicker" style="margin-bottom:20px">
+Contents / Placeholder
+</div>
+<div class="chapter">
+<span class="number">01</span>
+<strong>Lorem ipsum dolor</strong><span>↗</span>
+</div>
+<div class="chapter">
+<span class="number">02</span>
+<strong>Consectetur adipiscing</strong><span>↗</span>
+</div>
+<div class="chapter">
+<span class="number">03</span>
+<strong>Sed do eiusmod tempor</strong><span>↗</span>
+</div>
+<div class="chapter">
+<span class="number">04</span>
+<strong>Ut enim ad minim veniam</strong><span>↗</span>
+</div>
+<div class="chapter">
+<span class="number">05</span>
+<strong>The documentary record</strong><span>↗</span>
+</div>
+</section>
+
+<footer>
+<span>© 2026 Ally Darling</span>
+<span>Independent by design.</span>
+</footer>
+</main>
 </body>
 </html>
