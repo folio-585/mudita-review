@@ -196,17 +196,17 @@ In [another response](https://forum.mudita.com/t/16385/130) that day, she acknow
 
 The distinction between optional use and optional presence is central to these exchanges. Customers did not need to be persuaded that other people found InkApps useful. They wanted to know why that usefulness required them to retain it. Directing owners toward hiding the store or an unofficial ADB workaround, as Kiciński [did on December 3](https://forum.mudita.com/t/16572/65), did not answer their request.
 
-Nor does the popularity of independently installed applications establish that owners generally wanted an app store on the phone. Mudita's community manager has acknowledged that satisfied customers may have little reason to participate in discussions about new functionality. My own Kompakt cost several hundred dollars and has become part of my daily life. My continued use of it should not be mistaken for approval of the changes. If Mudita wants to establish how many existing owners want InkApps on their phones, allowing them to remove it would be a particularly informative way of finding out.
+The ability to remove InkApps would also provide Mudita with a more meaningful measure of customer demand. The popularity of independently installed applications does not establish that owners generally wanted an app store on the phone. Mudita's community manager has acknowledged that satisfied customers may have little reason to participate in discussions about new functionality. But silence is not necessarily an indication of satisfaction, either. My own Kompakt cost several hundred dollars and has become part of my daily life. My continued use of it should not be mistaken for approval of the changes. If Mudita wants to establish how many existing owners want InkApps on their phones, allowing them to remove it would be a particularly informative way of finding out.
 
 Across these explanations, a consistent pattern emerges. Mudita asks customers to evaluate the platform in terms of what it offers them today: convenient downloads, easier updates and selected applications. It explains the conditions of access and the difficulty of removal without discussing the commercial objectives that give those decisions additional significance. The procurement records allow the individual additions to be understood as part of a much larger development project.
 
 ## The limits of curation
 
-The difficulty with defining permissible applications as tools is that almost every source of digital distraction has a legitimate use. A web browser is a particularly good example. On [December 2](https://forum.mudita.com/t/16572/45), Kiciński explained:
+In explaining what kinds of applications might be appropriate for InkApps, Mudita has emphasized their usefulness as tools. On [December 2](https://forum.mudita.com/t/16572/45), Kiciński explained:
 
 > For us, InkApps is primarily about giving people access to additional tools. Even a web browser can sometimes be a necessary tool. I’ve experienced that myself while travelling around Asia.
 
-A browser may be indispensable when travelling. It is also a means of accessing social media, news feeds, shopping sites and video platforms. Before 2.0, owners who needed a browser could install one from a computer. Those who purchased the Kompakt to avoid readily accessible online content were under no obligation to have one. Mudita did not need to decide whether a browser belonged on everybody's phone; the original product allowed each owner to make that decision independently.
+The difficulty with this distinction is that almost every source of digital distraction has a legitimate use. A browser may be indispensable when travelling. It is also a means of accessing social media, news feeds, shopping sites and video platforms. Before 2.0, owners who needed a browser could install one from a computer. Those who purchased the Kompakt to avoid readily accessible online content were under no obligation to have one. Mudita did not need to decide whether a browser belonged on everybody's phone; the original product allowed each owner to make that decision independently.
 
 InkApps places decisions about the accessibility of that functionality in Mudita's hands. Applications in the store receive a letter grade, the [Mudita Score](https://mudita.com/mudita-inkapps/), assessing their treatment of users' attention and data. This is distinct from the rating an application receives from users.
 
@@ -285,8 +285,6 @@ Mudita owes its existing Kompakt owners a supported means of permanently removin
 The Calm Tech Institute should independently reassess the Kompakt running its current software and publicly clarify what its Platinum certification means for prospective customers. I also intend to ask the other awarding organizations to consider the changes to the product since their assessments.
 
 For anyone considering buying a Kompakt, I encourage you to examine the documentary record accompanying this investigation. The phone may, in its current form, meet your needs. Before purchasing one, ask yourself whether you trust Mudita to respect those needs once you have given it your money. That is a question I wish I had asked.
-
----
 
 ## A note on the use of artificial intelligence
 
