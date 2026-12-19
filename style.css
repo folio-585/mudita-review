@@ -59,3 +59,5 @@ article h2.editorial-note{margin-top:3.5rem;font-size:1.35rem}
 .audio-chapters li{margin:.3rem 0}
 .audio-chapters li span{display:inline-block;min-width:4.3em;font-variant-numeric:tabular-nums;color:var(--muted)}
 @media print{.audio-edition{display:none}}
+
+footer .site-size{flex-basis:100%;font-size:.85em;color:var(--muted)}
