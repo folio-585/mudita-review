@@ -39,3 +39,6 @@ h2{border-top:1px solid var(--line);padding-top:.75rem}
 footer{border-top:1px solid var(--line)}
 @media(max-width:600px){.top{font-size:.8rem;gap:.7rem}.top nav{order:3;flex-basis:100%;gap:.85rem}.deck{font-size:1.05rem}}
 @media print{.hero,article,.prose{max-width:none}h1{font-size:26pt}}
+
+/* Evidence library: readable directly on the website, no JavaScript. */
+.evidence-nav{margin:1.2rem 0 1.8rem;font-size:.94rem;line-height:1.8}.exhibit{padding:.85rem 0 .9rem;border-bottom:1px solid var(--line)}.exhibit h3{margin:.1rem 0 .35rem;font-size:1.12rem}.exhibit p{margin:0 0 .55rem}.exhibit-meta,.small{font-size:.84rem;color:var(--muted)}.source-list li{margin:.8rem 0}.source-list .host{overflow-wrap:anywhere}

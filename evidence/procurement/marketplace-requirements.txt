@@ -1,0 +1,26 @@
+Commercial marketplace requirements
+mudita.review — Investigative Record
+Reference note prepared December 19, 2026. English summary, not a reproduction or certified translation.
+
+Original notice: MMD_248294, architecture work for Task 3.
+Project: FENG.01.01-IP.02-0685/23
+Buyer: Mudita Sp. z o.o.
+Tender deadline: October 13, 2025, 23:59.
+
+Where to read: section 1, "Szczegółowy opis planowanych prac zadania" (detailed scope of planned work), subsections a and b.
+
+Mobile application:
+- Catalog browsing, sorting and filtering; installation, removal and updates.
+- Secure distribution on third-party devices and warnings about potentially harmful apps.
+- Payments for purchased apps or subscriptions, refunds under applicable policies, and user account management.
+
+Backend:
+- Verification and approval of developers and apps, publishing, and statistics.
+- Payment integration.
+- Fee and commission policies differentiated by app type or sales thresholds.
+- Global software distribution, account creation, modification and deletion, and retention of customer purchase records.
+
+This is a procurement specification of planned work, not proof that all listed features have been implemented. The detailed commercial requirements were documented by October 2025; the December 2023 notice establishes the earlier distribution project, not the date each commercial feature was conceived.
+
+Original source:
+https://oneplace.marketplanet.pl/en/zapytania-ofertowe-przetargi/-/rfp/view/3266418/mmd_248294-wykonanie-zleconych-prac-badawczych-na-stanowisku-architekt-dla-zadania-3-

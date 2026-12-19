@@ -1,0 +1,21 @@
+Funding and project scope
+mudita.review — Investigative Record
+Reference note prepared December 19, 2026. English summary, not a reproduction or certified translation.
+
+Project: FENG.01.01-IP.02-0685/23
+Applicant: Mudita Sp. z o.o.
+Funding round: February 21–May 9, 2023 (PARP list, page 1).
+Grant: PLN 6,199,164.18 (PARP list, page 4, entry 30).
+Total project value: PLN 10,809,512.84 (Mudita's EU project disclosure).
+Difference: PLN 4,610,348.66, about 42.65% of total project value.
+The difference does not establish a funding shortfall or the origin of the remaining financing.
+
+Mudita describes two outcomes: a development toolkit for E Ink applications and an integrated Android distribution platform. The project encompasses both, so the entire budget must not be attributed to InkApps alone.
+
+The December 19, 2023 procurement notice is identified in the article as a tender for Java/Kotlin development under this project. Its current web viewer requires JavaScript; its original bytes are not included here.
+
+Original sources:
+https://bip.parp.gov.pl/storage/grants/documents/743/Sciezka-SMART_nabor-1_2023_projekty-pozytywne---Aktualizacja-nr-2.pdf
+See page 4, entry 30, and page 1 for the funding round.
+https://mudita.com/pl/projekty-ue/
+https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/182970

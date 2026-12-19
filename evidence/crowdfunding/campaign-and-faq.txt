@@ -1,0 +1,22 @@
+Kickstarter campaign and FAQ
+mudita.review — Investigative Record
+Reference note prepared December 19, 2026 from public-facing Kickstarter text captured December 19, 2026 UTC. Not an original page or full transcript.
+
+Campaign period: October 29–December 2, 2024.
+Final Kickstarter result: EUR 353,751 pledged by 1,078 backers against a EUR 150,000 goal.
+Campaign page displayed last updated June 9, 2025.
+
+The campaign presents deliberate limitations, essential apps, simplicity and privacy as important product characteristics. It also promises to keep backers informed about development and gives them a role in shaping future products.
+
+FAQ answer bearing an October 31, 2024 modification date: the device has no app store "at the moment"; manual APK installation is possible but users are cautioned about compatibility. The qualification is not a categorical promise that a store will never appear.
+
+Warranty FAQ, also dated October 31, 2024: two years of warranty and three years of software and security updates.
+
+March 21, 2025 campaign update: the company credits its backers with helping make the device possible. The relevant text was visible in the captured update listing, even though individual update pages failed to load during collection.
+
+The captured campaign is not an exact record of the original campaign as displayed throughout its funding period. Some updates were backers-only or not retrieved; comments, embedded images and video were not fully audited. No conclusion about every communication to every backer is warranted.
+
+Original sources:
+https://www.kickstarter.com/projects/mudita/mudita-kompakt
+https://www.kickstarter.com/projects/mudita/mudita-kompakt/faqs
+https://www.kickstarter.com/projects/mudita/mudita-kompakt/posts/4342780

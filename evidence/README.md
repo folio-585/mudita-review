@@ -1,28 +1,19 @@
-# Documentary exhibits
+# Investigative Record
 
-The [Investigative Record](https://mudita.review/record.html) is the public index of the investigation's sources. The article also contains inline links.
+The public-facing [Investigative Record](https://mudita.review/record.html) is the easiest way to read or download material here. No GitHub account is needed.
 
-**Release status:** No locally preserved documentary exhibit has yet been released in this directory. The links in the Investigative Record are available now. A link to a source does not guarantee its continued availability or the preservation of its historical contents.
+## Available materials
+
+- [Funding and project scope](procurement/funding-and-project.txt)
+- [Commercial marketplace requirements](procurement/marketplace-requirements.txt)
+- [Kickstarter campaign and FAQ](crowdfunding/campaign-and-faq.txt)
+- [Development roadmap comparison](roadmaps/roadmap-comparison.txt)
+- [Complete source index](source-index.csv) (CSV, grouped by article section)
+
+The four text documents are author-prepared reference notes, not original exhibits. Original sources are linked in each note. No locally preserved source PDFs, screenshots or raw captures have been released yet.
 
 ## Release methodology
 
-Each published exhibit should be accompanied by a source locator, a descriptive title, its publication date where established, its capture date where known, and a note identifying any redactions, transformations or translations.
+Each original exhibit, when released, should include a descriptive title, original source locator, publication date where established, capture date where known, and a note identifying any redactions, transformations or translations. Preserve originals separately; inspect metadata, embedded text, links, annotations, attachments and visual contents before release. Review redistribution rights and link to the original rather than redistributing it where appropriate. Calculate SHA-256 checksums from actual released source copies after any modifications.
 
-- Preserve original captures separately; do not present a modified copy as an original.
-- Review released material for unrelated personal information, identifying metadata, annotations, attachments, embedded text and links.
-- Review redistribution rights. Where redistribution is not appropriate, provide a source locator instead.
-- Preserve the distinction between original-language documents and translations or summaries.
-- Calculate SHA-256 checksums from the actual released files after any modifications.
-
-An exhibit manifest and checksum file will accompany released exhibits when available. Their absence at this stage is intentional.
-
-## Principal sources
-
-- [December 19, 2023 procurement notice](https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/182970), project FENG.01.01-IP.02-0685/23.
-- [PARP approved project list](https://bip.parp.gov.pl/storage/grants/documents/743/Sciezka-SMART_nabor-1_2023_projekty-pozytywne---Aktualizacja-nr-2.pdf), page 4.
-- [Mudita's EU-funded project disclosure](https://mudita.com/pl/projekty-ue/).
-- [Kompakt Kickstarter campaign](https://www.kickstarter.com/projects/mudita/mudita-kompakt) and [FAQ](https://www.kickstarter.com/projects/mudita/mudita-kompakt/faqs).
-- [Task 3 marketplace architecture procurement specification](https://oneplace.marketplanet.pl/en/zapytania-ofertowe-przetargi/-/rfp/view/3266418/mmd_248294-wykonanie-zleconych-prac-badawczych-na-stanowisku-architekt-dla-zadania-3-), bids due October 13, 2025.
-- [Calm Tech Institute award announcement](https://www.calmtech.institute/post/announcing-the-first-wave-of-calm-tech-certified-awardees-for-2025), October 16, 2025.
-
-These are source locators, not a complete exhibit inventory. See the Investigative Record for the full article-linked index and limitations.
+The dates of historical captures are not necessarily the dates changes were made. Public forum posts are not a representative survey. Planned features are not evidence of implementation. See the article and public Investigative Record for limitations.

@@ -23,7 +23,7 @@ This repository is the public companion to the investigation. Its purpose is to 
 
 The article links to its sources directly. The Investigative Record also collects those links by section and identifies key procurement, crowdfunding, roadmap and certification documents.
 
-The initial release is a source index, not a complete downloadable archive. Locally preserved exhibits have not yet been released. Selected copies will be included only after review for accuracy, privacy and redistribution rights. Originals, modified copies and translations must be clearly distinguished. SHA-256 checksums will identify the actual files made available here, not unpublished originals.
+The [Investigative Record](https://mudita.review/record.html) is the primary reading interface; no GitHub experience or account is required. Four downloadable reference notes and a CSV source index are available in [evidence/](evidence/). These notes are summaries, not original exhibits. Locally preserved source copies have not yet been released. Selected copies will be included only after review for accuracy, privacy and redistribution rights. Originals, modified copies and translations must be clearly distinguished. SHA-256 checksums will identify the actual files made available here, not unpublished originals.
 
 The investigation distinguishes documented commercial requirements from implemented features, source publication dates from capture dates, and evidence from inference. Public forum statements are not treated as a representative survey of customers. See [evidence/README.md](evidence/README.md) for the release methodology.
 

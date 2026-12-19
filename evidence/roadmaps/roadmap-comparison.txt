@@ -1,0 +1,25 @@
+Development roadmap comparison
+mudita.review — Investigative Record
+Reference note prepared December 19, 2026 from the historical roadmap audit reviewed December 15, 2026. Dates are archive captures, not exact decision dates. English summary, not a full page copy.
+
+September 10, 2025
+2026 plans included lock screen customization, selectable E Ink modes, music player improvements, clearing call history and custom notification sounds.
+https://web.archive.org/web/20250910022925/https://mudita.com/products/phones/mudita-kompakt-roadmap/upcoming-updates/
+
+February 2, 2026
+Lock screen customization and selectable E Ink modes had Q3 targets. Music player, call history and custom audio options remained on the 2026 pipeline.
+https://web.archive.org/web/20260202032752/https://mudita.com/products/phones/mudita-kompakt-roadmap/upcoming-updates/
+
+August 8, 2026
+All five remained on the 2026 radar, without their earlier specific delivery dates. InkApps, Kalm and Google Calendar did not appear in the captured plan.
+https://web.archive.org/web/20260808003554/https://mudita.com/products/phones/mudita-kompakt-roadmap/upcoming-updates/
+
+September 22, 2026
+Autumn release plan included InkApps, Kalm Launcher and Google Calendar synchronization. All five longstanding items appeared on the following year's radar.
+https://web.archive.org/web/20260922095442/https://mudita.com/products/phones/mudita-kompakt-roadmap/upcoming-updates/
+
+November 28, 2026
+Music player, call history and notification sound improvements were scheduled for early 2027. Selectable E Ink modes and sleep screen customization remained on the 2027 radar. Sleep screen and lock screen customization should not be assumed identical. Selected built-in application removal was on the radar without a release date or specific commitment to InkApps.
+https://web.archive.org/web/20261128090023/https://mudita.com/products/phones/mudita-kompakt-roadmap/upcoming-updates/
+
+The captures establish changes in published development priorities, not internal staffing, precise decision dates or a direct causal allocation of resources. Some prior features were delivered, including e-reader improvements and custom ringtones.
