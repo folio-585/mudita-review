@@ -12,7 +12,7 @@ Over the following weeks, Mudita's representatives explained why InkApps was use
 
 The procurement records for that project reveal ambitions considerably beyond the collection of free applications Mudita currently offers its customers. They also raise a question about the campaign that helped bring the Kompakt into existence: what did Mudita tell the people whose support it was soliciting, and what was the company already developing when it asked for that support?
 
-## 1. The promise
+## What Mudita promised
 
 On October 29, 2024, Mudita [launched a Kickstarter campaign](https://mudita.com/about/media/kickstarter-goes-live-for-mudita-kompakt-on-october-29th/) for the Kompakt. By the time it concluded on December 2, 1,078 backers had pledged €353,751 against a €150,000 funding goal. The principal reward tiers offered a phone at €299 or €325, or two phones for €569. Those backers were committing their money months before the devices were due to ship.
 
@@ -46,7 +46,7 @@ Mudita itself acknowledged the role its early supporters had played in making th
 
 Those words deserve particular attention in light of what else Mudita had been developing.
 
-## 2. The parallel project
+## The distribution project
 
 On October 22, 2026, Mudita [introduced InkApps](https://mudita.com/community/blog/meet-inkapps-more-choice-for-your-mudita-kompakt/) under the heading *An idea that grew with the community*. Its announcement credited Kompakt owners and independent developers with inspiring the new platform. On November 30, Mudita representative Michał Stasiuk [joined the discussion](https://forum.mudita.com/t/16572/42) about the changes introduced in version 2.0:
 
@@ -88,7 +88,7 @@ The Kickstarter FAQ did qualify its description of the absence of an app store w
 
 The significance of the procurement records is not that Mudita might eventually sell applications. It is that, while the company was building and selling a phone distinguished by its deliberate limitations, it was simultaneously pursuing the infrastructure for a different kind of relationship with the people who owned such devices. When those projects converged, the owners' ability to decline that relationship became a matter of considerable importance.
 
-## 3. Whose priorities?
+## Development priorities
 
 For many Kompakt owners, the development work they were most interested in concerned the functions the phone already provided. In [May 2025](https://forum.mudita.com/t/kompakt-alarm-issues/8663), customers were reporting problems with the alarm. On [December 5, 2025](https://forum.mudita.com/t/music-app-updates-after-os-k-1-4/12494), a customer requested the ability to play album tracks in their intended order rather than alphabetically. On [March 16, 2026](https://forum.mudita.com/t/music-player-song-order/13742), another customer raised the same problem. Mudita's community manager confirmed that improvements were planned and suggested CalmMusic, a player developed by a member of the community.
 
@@ -114,7 +114,7 @@ From version 1.1.0 through 2.0.0, Mudita issued at least eight documented softwa
 
 The [November 28 roadmap](https://web.archive.org/web/20261128090023/https://mudita.com/products/phones/mudita-kompakt-roadmap/upcoming-updates/) finally schedules music player, call history and notification sound improvements for early 2027, alongside Google Contacts synchronization and further Google Calendar improvements. Removal of selected built-in apps remains on the radar, with neither a delivery date nor a specific commitment to InkApps. The company found the resources to put a store on the Kompakt. It had not committed to giving owners a way to take it off.
 
-## 4. The convergence
+## InkApps and existing customers
 
 When MuditaOS K 2.0 began [rolling out on November 18, 2026](https://forum.mudita.com/t/16382/1), nine days before Black Friday, the company's distribution platform became part of the phones its customers already owned. Its [promotional material](https://mudita.com/mudita-inkapps/) emphasized the convenience of discovering and installing applications without a computer. For customers who valued the friction of sideloading, the important question was whether they could retain the experience they had purchased.
 
@@ -146,13 +146,13 @@ Kiciński [indicated](https://forum.mudita.com/t/16572/64) that removal required
 
 Recall that the Kickstarter FAQ expressly promised three years of software and security updates. Mudita is contemplating an arrangement in which a platform it had not planned to make removable would participate in maintaining the phone. Customers asking to preserve the original experience should not have to choose between that experience and the continuing support the company promised them.
 
-## 5. Explaining InkApps
+## Mudita's explanations
 
 The procurement records allow us to examine the explanations Mudita has offered customers in a context those explanations have largely omitted.
 
 When a forum user raised concerns about an app store and the possible inclusion of a browser, Mudita's community manager [responded on October 26](https://forum.mudita.com/t/16074/17) that InkApps was not an app store in the conventional sense and would not offer an endless selection of applications. It would be curated. The distinction describes the size and selection of its catalog, but it does not alter its function as a means of discovering, obtaining and maintaining software. Nor does it address the kind of marketplace specified in the procurement records.
 
-### Maintenance
+### Software maintenance
 
 In its [November 23 announcement](https://mudita.com/community/blog/muditaos-k-2-0-is-here-minimalist-on-your-terms/), Mudita described the new operating system as the foundation of a growing ecosystem. On [November 30](https://forum.mudita.com/t/16572/42), Stasiuk explained that the company intended to use InkApps to distribute and update applications currently bundled with the operating system.
 
@@ -160,7 +160,7 @@ Separating built-in applications from the operating system can make it easier to
 
 The proposed dependence on InkApps is a consequence of the architecture Mudita intends to adopt. When the company's founder cites that architecture as an obstacle to removal, he is invoking a constraint arising from the company's own development decisions. The procurement records establish another reason why the platform might be valuable to Mudita: it provides the infrastructure for an ongoing commercial relationship with the owners of its devices.
 
-### Identification
+### The Mudita Account
 
 InkApps is part of a [shared account system](https://mudita.com/mudita-account/) encompassing Mudita's online shop, community forum, developer portal and application collection. Ordinary use of the Kompakt does not require an account, but downloading even a free application through InkApps does. Before its introduction, owners could obtain compatible applications directly from independent developers without identifying themselves to Mudita.
 
@@ -182,7 +182,7 @@ Kiciński's professed difficulty recalling the technical reason for requiring an
 
 Given Kiciński's professional experience, there is every reason to expect him to understand the commercial objectives of a development project valued at approximately $2.6 million. Yet when explaining why customers must identify themselves to download even free applications, he makes no mention of those objectives. Instead, he advances a questionable technical justification and presents personal registration as the more privacy-conscious alternative. For a company that markets its products on the strength of its commitment to privacy, the omission is particularly troubling.
 
-### Optionality
+### What 'optional' means
 
 On [November 26](https://forum.mudita.com/t/16385/128), Mudita's community manager wrote:
 
@@ -200,7 +200,7 @@ Nor does the popularity of independently installed applications establish that o
 
 Across these explanations, a consistent pattern emerges. Mudita asks customers to evaluate the platform in terms of what it offers them today: convenient downloads, easier updates and selected applications. It explains the conditions of access and the difficulty of removal without discussing the commercial objectives that give those decisions additional significance. The procurement records allow the individual additions to be understood as part of a much larger development project.
 
-## 6. The limits of curation
+## The limits of curation
 
 The difficulty with defining permissible applications as tools is that almost every source of digital distraction has a legitimate use. A web browser is a particularly good example. On [December 2](https://forum.mudita.com/t/16572/45), Kiciński explained:
 
@@ -230,7 +230,7 @@ Rather than expose the existing choice of providers, Mudita substituted a Google
 
 Google Calendar synchronization is optional to use and disabled by default. Unlike the store, it does not require owners to establish an account to use an unrelated application. Its significance here is that Mudita selected a more restrictive implementation of an existing provider-independent tool, on a phone whose independence from Google had been one of its distinguishing qualities.
 
-## 7. Selling the promise
+## Certification and retail marketing
 
 In September 2025, the Calm Tech Institute awarded the Kompakt its highest level of certification, Platinum, with a score of 89.86. The Institute's certification assesses how a product treats its user's attention. In its [October 16 announcement](https://www.calmtech.institute/post/announcing-the-first-wave-of-calm-tech-certified-awardees-for-2025), the Institute described the certified phone:
 
