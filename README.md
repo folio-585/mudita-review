@@ -1,0 +1,48 @@
+# Mudita: Big Tech, but Make It Calm
+
+**An independent investigation by Ally Darling.** First published December 19, 2026.
+
+[Read the article at mudita.review](https://mudita.review/) · [Investigative Record](https://mudita.review/record.html) · [About](https://mudita.review/about.html)
+
+This investigation examines the relationship between Mudita's crowdfunding representations, its publicly funded application distribution project, and the subsequent introduction of InkApps to the Kompakt. It considers consumer choice, software maintenance, commercial distribution, corporate communications and product certification.
+
+This repository is the public companion to the investigation. Its purpose is to make the article, its sources and its presentation accessible for independent examination and preservation.
+
+## Repository contents
+
+| Path | Contents |
+| --- | --- |
+| [manuscript.md](manuscript.md) | Current published article in Markdown |
+| [index.html](index.html) | Article as presented on mudita.review |
+| [record.html](record.html) | Investigative Record: source links, chronology and limitations |
+| [about.html](about.html) | Information about the investigation and website |
+| [style.css](style.css) | Shared website stylesheet |
+| [evidence/](evidence/) | Documentary exhibit index and release methodology |
+
+## Documentary evidence
+
+The article links to its sources directly. The Investigative Record also collects those links by section and identifies key procurement, crowdfunding, roadmap and certification documents.
+
+The initial release is a source index, not a complete downloadable archive. Locally preserved exhibits have not yet been released. Selected copies will be included only after review for accuracy, privacy and redistribution rights. Originals, modified copies and translations must be clearly distinguished. SHA-256 checksums will identify the actual files made available here, not unpublished originals.
+
+The investigation distinguishes documented commercial requirements from implemented features, source publication dates from capture dates, and evidence from inference. Public forum statements are not treated as a representative survey of customers. See [evidence/README.md](evidence/README.md) for the release methodology.
+
+## Website
+
+The website consists of plain HTML and CSS. No build system, JavaScript, external fonts or analytics are required. It is hosted using GitHub Pages. To view a local copy, serve the repository root with any static HTTP server; for example:
+
+```sh
+python3 -m http.server 8000
+```
+
+Open `http://localhost:8000/` in a browser. The dark mode control uses CSS and does not persist across page loads.
+
+## Corrections and editorial responsibility
+
+The author welcomes specific, evidence-supported corrections. The article includes a disclosure of the use of artificial intelligence in research and preparation; editorial responsibility remains with the author.
+
+This repository is independent of Mudita and is not affiliated with the company.
+
+## Rights
+
+Copyright © 2026 Ally Darling for the original article and website materials. No general redistribution license is granted by this notice. Third-party documents, quotations and software remain subject to their respective rights and applicable licenses.
