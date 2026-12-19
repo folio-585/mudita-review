@@ -1,0 +1,301 @@
+[
+  {
+    "path": "retail/retail-north-american-bundle-2026-11-28.pdf",
+    "title": "North American Kompakt & Bell 2 bundle",
+    "source_url": "https://store.mudita.com/mudita-kompakt-north-america-bell-2",
+    "capture_date": "November 28, 2026",
+    "source_date": "",
+    "original_pages": [
+      1,
+      2,
+      3
+    ],
+    "format": "selected rasterized excerpts; unrelated content, original metadata and embedded links omitted",
+    "notes": "",
+    "sha256": "17b8ace64dfe8088a620de0a8bb2006cb470ff2e84f92e92f504317cbe9392a0",
+    "bytes": 86337
+  },
+  {
+    "path": "retail/retail-global-bundle-2026-11-28.pdf",
+    "title": "Global Kompakt & Harmony 2 bundle",
+    "source_url": "https://store.mudita.com/store/mudita-kompakt-global-harmony-2",
+    "capture_date": "November 28, 2026",
+    "source_date": "",
+    "original_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "format": "selected rasterized excerpts; unrelated content, original metadata and embedded links omitted",
+    "notes": "",
+    "sha256": "d303c7b2fe32671b61f0e979c60cf9f6338a1163b47a90fb24bdee120c0d17cd",
+    "bytes": 91945
+  },
+  {
+    "path": "cti/cti-kompakt-award-2026-12-16.pdf",
+    "title": "Calm Tech Institute: Kompakt award announcement",
+    "source_url": "https://www.calmtech.institute/post/announcing-the-first-wave-of-calm-tech-certified-awardees-for-2025",
+    "capture_date": "December 16, 2026",
+    "source_date": "",
+    "original_pages": [
+      3
+    ],
+    "format": "selected rasterized excerpts; unrelated content, original metadata and embedded links omitted",
+    "notes": "",
+    "sha256": "eb6af2ad46f99456fec5ae270f96c37b9f973f20fac4fd7e7ad6e3257b165067",
+    "bytes": 111583
+  },
+  {
+    "path": "forum/forum-initial-feedback-2026-12-10.pdf",
+    "title": "Founder: account requirement and maintenance",
+    "source_url": "https://forum.mudita.com/t/16385",
+    "capture_date": "2026-12-10",
+    "source_date": "",
+    "original_pages": [
+      17,
+      18,
+      19
+    ],
+    "format": "selected rasterized visual excerpts",
+    "notes": "",
+    "sha256": "fd1052af39080d186d439f0053d8c55a797e8c5eee5c15c2df4c77d09568d367",
+    "bytes": 405162
+  },
+  {
+    "path": "forum/forum-update-discussion-2026-12-16.pdf",
+    "title": "Management: InkApps rationale and removal",
+    "source_url": "https://forum.mudita.com/t/16572",
+    "capture_date": "2026-12-16",
+    "source_date": "",
+    "original_pages": [
+      24,
+      26,
+      31,
+      32,
+      34
+    ],
+    "format": "selected rasterized visual excerpts",
+    "notes": "",
+    "sha256": "e7ea9311cf5d806fce7d2cbc65a3a33d4027f086b450a42c643218287d9b3e7b",
+    "bytes": 643764
+  },
+  {
+    "path": "retail/retail-north-american-standalone-2026-11-28.pdf",
+    "title": "North American Kompakt retail listing",
+    "source_url": "https://store.mudita.com/mudita-kompakt-north-america",
+    "capture_date": "2026-11-28",
+    "source_date": "",
+    "original_pages": [
+      1,
+      2,
+      6,
+      10,
+      13,
+      18,
+      19
+    ],
+    "format": "selected rasterized visual excerpts",
+    "notes": "",
+    "sha256": "4082ba662845e5a8907cefccc736dfff8226f81d106d7e9f83f6f61b9872aa7c",
+    "bytes": 276065
+  },
+  {
+    "path": "retail/retail-global-standalone-2026-11-28.pdf",
+    "title": "Global Kompakt retail listing",
+    "source_url": "https://store.mudita.com/store/mudita-kompakt-global",
+    "capture_date": "2026-11-28",
+    "source_date": "",
+    "original_pages": [
+      1,
+      2,
+      6,
+      10,
+      13,
+      18,
+      19
+    ],
+    "format": "selected rasterized visual excerpts",
+    "notes": "",
+    "sha256": "fcf8ed6ed9be0e656966de5356ed62e4d00a69dbe666fc110a1b1ec072e77f16",
+    "bytes": 276040
+  },
+  {
+    "path": "crowdfunding/crowdfunding-kickstarter-campaign-2026-11-29.pdf",
+    "title": "Kickstarter campaign: essential applications",
+    "source_url": "https://www.kickstarter.com/projects/mudita/mudita-kompakt",
+    "capture_date": "29 November 2026",
+    "source_date": "",
+    "original_pages": [
+      9
+    ],
+    "format": "selected rasterized excerpts",
+    "notes": "Campaign page subsequently updated; not an original 2024 capture.",
+    "sha256": "3043333b9411a6c57714c7b2d870ae6fd96372e31b38f1e14ea8b293c40bf775",
+    "bytes": 69831
+  },
+  {
+    "path": "crowdfunding/crowdfunding-kickstarter-faq-2026-11-26.pdf",
+    "title": "Kickstarter FAQ: apps and support",
+    "source_url": "https://www.kickstarter.com/projects/mudita/mudita-kompakt/faqs",
+    "capture_date": "26 November 2026",
+    "source_date": "",
+    "original_pages": [
+      4,
+      7
+    ],
+    "format": "selected rasterized excerpts",
+    "notes": "Answers dated 31 October 2024; the app-store statement is qualified.",
+    "sha256": "a51f196442b33917a5e1bf8d71eb8ba4683e5c7a47ee7f05ca946e4aa2ff32e4",
+    "bytes": 394239
+  },
+  {
+    "path": "crowdfunding/crowdfunding-launch-announcement-2026-11-26.pdf",
+    "title": "Kickstarter launch announcement",
+    "source_url": "https://mudita.com/about/media/kickstarter-goes-live-for-mudita-kompakt-on-october-29th/",
+    "capture_date": "26 November 2026",
+    "source_date": "",
+    "original_pages": [
+      7
+    ],
+    "format": "selected rasterized excerpts",
+    "notes": "Announcement concerns the 29 October 2024 campaign launch.",
+    "sha256": "d327f6cb3f01505b1bc1887d6fc2902d2a957676c83be501730eb56a601e408d",
+    "bytes": 92875
+  },
+  {
+    "path": "crowdfunding/crowdfunding-success-announcement-2026-11-26.pdf",
+    "title": "Kickstarter success announcement",
+    "source_url": "https://mudita.com/media/tremendous-mudita-kompakt-kickstarter-success",
+    "capture_date": "26 November 2026",
+    "source_date": "",
+    "original_pages": [
+      3
+    ],
+    "format": "selected rasterized excerpts",
+    "notes": "Announcement dated 6 December 2024.",
+    "sha256": "b73486e02a15eab500d520940936a3a514028c2c452dd4b77e189eec468a722f",
+    "bytes": 41958
+  },
+  {
+    "path": "marketing/marketing-inkapps-score-2026-11-26.pdf",
+    "title": "InkApps: application rating system",
+    "source_url": "https://mudita.com/mudita-inkapps/",
+    "capture_date": "26 November 2026",
+    "source_date": "",
+    "original_pages": [
+      8
+    ],
+    "format": "selected rasterized excerpts",
+    "notes": "The score describes application characteristics; it is not a removal control.",
+    "sha256": "6171ac19d9ce5836a986cfeb5728e3230f24730abc65303c0f384b0857b25254",
+    "bytes": 81458
+  },
+  {
+    "path": "marketing/marketing-flexibility-archive-2026-03-11.pdf",
+    "title": "Flexibility article: archived version",
+    "source_url": "https://web.archive.org/web/20260311131240/https://mudita.com/community/blog/why-mudita-kompakt-is-considered-a-flexible-minimalist-phone/",
+    "capture_date": "28 November 2026",
+    "source_date": "",
+    "original_pages": [
+      7,
+      8
+    ],
+    "format": "selected rasterized excerpts",
+    "notes": "Wayback snapshot dated 11 March 2026. The PDF was printed on 28 November.",
+    "sha256": "42fe52f510f0fc398dc4cfb91a83a07e25455ad97ecc644bab79f3e8514f0e64",
+    "bytes": 113419
+  },
+  {
+    "path": "marketing/marketing-flexibility-live-2026-11-28.pdf",
+    "title": "Flexibility article: post-update version",
+    "source_url": "https://mudita.com/community/blog/why-mudita-kompakt-is-considered-a-flexible-minimalist-phone/",
+    "capture_date": "28 November 2026",
+    "source_date": "",
+    "original_pages": [
+      7,
+      8
+    ],
+    "format": "selected rasterized excerpts",
+    "notes": "Live-page capture after the November 2026 operating system update.",
+    "sha256": "2012e9b5c5870dda8f122481d5c508458770c0354a70ba6d408fe44ec20f3996",
+    "bytes": 130204
+  },
+  {
+    "path": "marketing/marketing-mudita-account-2026-11-26.pdf",
+    "title": "Mudita Account: shared sign-in",
+    "source_url": "https://mudita.com/mudita-account/",
+    "capture_date": "26 November 2026",
+    "source_date": "",
+    "original_pages": [
+      2
+    ],
+    "format": "selected rasterized excerpts",
+    "notes": "Shows shared sign-in across four services, not by itself the requirement for every download.",
+    "sha256": "fce0662a20b827a7bd69d38c9d4c8e4b50eb59b652b903cefa78065553c1f8f4",
+    "bytes": 62288
+  },
+  {
+    "path": "procurement/procurement-parp-grant-award.pdf",
+    "title": "PARP: grant award list",
+    "source_url": "https://bip.parp.gov.pl/storage/grants/documents/743/Sciezka-SMART_nabor-1_2023_projekty-pozytywne---Aktualizacja-nr-2.pdf",
+    "capture_date": "2026-12-19",
+    "source_date": "2024-04-25 (approval date of updated list)",
+    "original_pages": [
+      1,
+      4,
+      22
+    ],
+    "format": "Selected rasterized visual excerpts, original Polish",
+    "notes": "Selected visual excerpts of pages 1, 4 and 22. The date on page 22 is the approval date of this updated list, not necessarily the date of the initial grant decision. Other applicants omitted.",
+    "sha256": "0f9dba9296b200b5934bd6a5e50a93e6604b715e2d1f229f02a71b45cb56f694",
+    "bytes": 182903
+  },
+  {
+    "path": "procurement/procurement-december-2023-tender.pdf",
+    "title": "December 2023 procurement notice",
+    "source_url": "https://bazakonkurencyjnosci.funduszeeuropejskie.gov.pl/ogloszenia/182970",
+    "capture_date": "2026-12-19",
+    "source_date": "2023-12-19",
+    "original_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "format": "Selected rasterized visual excerpts, original Polish",
+    "notes": "Selected excerpts from official portal-generated PDF. Individual contact information and unrelated bidding terms omitted. This notice covers Task 1, not the detailed commercial scope of Task 3.",
+    "sha256": "a0df881e2ac737372310a2bc2a55f5b45f01f10063f0a1d3ff12c6a2e66e6458",
+    "bytes": 252753
+  },
+  {
+    "path": "procurement/procurement-mudita-eu-disclosure.pdf",
+    "title": "Mudita: EU-funded project disclosure",
+    "source_url": "https://mudita.com/projekty-ue/",
+    "capture_date": "2026-12-19",
+    "source_date": "Publication date not stated in capture",
+    "original_pages": [
+      1,
+      2
+    ],
+    "format": "Selected rasterized visual excerpts, original Polish",
+    "notes": "Selected excerpts. Intermediate technical discussion, website navigation and tracking parameters omitted. The capture displays a copyright notice; only relevant passages reproduced for documentary criticism.",
+    "sha256": "a360ad7700bee2fcab12f1d417b48b63f41c5332f8cc1959af6c1dbbc8c79150",
+    "bytes": 136418
+  },
+  {
+    "path": "procurement/procurement-marketplace-task-3.pdf",
+    "title": "Task 3: commercial marketplace architecture",
+    "source_url": "https://oneplace.marketplanet.pl/en/zapytania-ofertowe-przetargi/-/rfp/view/3266418/mmd_248294-wykonanie-zleconych-prac-badawczych-na-stanowisku-architekt-dla-zadania-3-",
+    "capture_date": "2026-12-19",
+    "source_date": "2025-10-13 (tender deadline; publication date not stated in capture)",
+    "original_pages": [
+      1,
+      2
+    ],
+    "format": "Selected rasterized visual excerpts, original Polish",
+    "notes": "Complete detailed Task 3 scope reproduced as a relevant excerpt; unrelated bidder terms and site footer omitted. The deadline is not a publication date. The reference to Annex 2 does not mean its contents are available here.",
+    "sha256": "461c31bb1bbfc7b2bd27c9c8c7ba02eb6e7f05fdb1356abfc2a6b32a05fabf86",
+    "bytes": 773343
+  }
+]

@@ -1,0 +1,85 @@
+MUDITA.REVIEW — PROCUREMENT RECORDS
+English translations of selected passages, prepared 19 December 2026
+AI-assisted, unofficial translations; consult the original Polish for authoritative wording. These translations cover the relevant portions, not every page of the records.
+
+1. PARP APPROVED PROJECTS LIST
+Original pages 1, 4 (entry 30), 22
+
+Programme: European Funds for a Modern Economy
+Measure: SMART Path FENG.01.01-IP.02-001/23/2023
+Call for applications: 21 February 2023 – 9 May 2023
+Positively evaluated projects
+Entry: 30
+Application number: FENG.01.01-IP.02-0685/23
+Applicant: Mudita limited liability company
+Project: Semi-automated tool supporting the creation of applications for devices with E Ink screens, with a secure system for distributing these applications.
+Funding amount: PLN 6,199,164.18
+Approval date of this updated list: 25 April 2024.
+
+2. DECEMBER 2023 PROCUREMENT NOTICE
+Original pages 1–4, selected passages
+
+Request for quotation no. 004-MMD-2023: performance of commissioned research work in the position of Programmer I (Senior Java/Kotlin Developer).
+Notice ID: 182970. Project: FENG.01.01-IP.02-0685/23.
+Publication date and last amendment: 19 December 2023.
+Tender submission deadline: 28 December 2023.
+Planned contract signature: December 2023.
+Buyer: Mudita Sp. z o.o.
+
+The subject of the procurement is the engagement of a person in the position of Programmer I to carry out tasks under the project, in accordance with the scope of Task 1.
+
+Outline: Senior Java/Kotlin Developer; involvement for 19 months, 160 working hours per month (3,040 hours total). Duties involve research and development aimed at creating a comprehensive design-system-type solution, including its component parts, for converting and creating mobile applications for Android. Work includes identification of key elements, designing the solution's architecture, analysing code and determining key elements, and designing and implementing system components in Kotlin.
+
+Stage 1 scheduled start: 1 January 2024; end: 31 July 2025. The detailed scope was available to interested contractors on submission of a signed confidentiality statement (original page 3; contact details omitted from the public excerpt).
+
+Editorial note: the tender concerns Task 1 and a planned schedule. It does not establish that the later marketplace requirements were already specified, or that work actually started on that date.
+
+3. MUDITA EU PROJECT DISCLOSURE
+Original pages 1–2, selected passages
+
+Mudita limited liability company received an EU grant for the project “Semi-automated tool supporting the creation of applications for devices with E Ink screens, with a secure system for distributing these applications.”
+
+The project comprises research and development in information technology aimed at developing:
+1. An innovative, advanced package of ready-made components, tools and libraries adapted to mobile devices with E Ink (EPD — Electronic Paper Display) screens; and
+2. A distribution platform for Android integrated with that system.
+
+The project will result in mutually compatible products: a package of components and tools supporting the creation and conversion of mobile applications called Mudita Mindful Design (MMD), and a distribution platform with implemented security mechanisms. The solution is intended for developers and consumers who will use E Ink applications and devices.
+
+Project value: PLN 10,809,512.84.
+Contribution from European Funds: PLN 6,199,164.18.
+
+4. TASK 3 MARKETPLACE ARCHITECTURE SPECIFICATION
+Original page 1, selected project description and complete detailed scope; original page 2, deadline and buyer
+
+MMD_248294: performance of commissioned research work in the position of Architect for Task 3.
+Project: FENG.01.01-IP.02-0685/23.
+Buyer: Mudita Sp. z o.o.
+Deadline for receipt of tenders: 13 October 2025, 23:59 (publication date not shown).
+
+Project description: The project concerns designing and implementing a system for publishing E Ink applications (for developers) and distributing them to mobile devices.
+
+Task 3: The scope includes creating a system for publishing E Ink applications (for developers) and distributing them to end devices. In particular, it focuses on developing semi-automated mechanisms for application verification and creating a distribution platform with a security system. The final result will be a compatible Mudita Mindful Design toolkit and a distribution platform incorporating mechanisms for security, verification and application distribution. Building this system requires designing the architecture of the platform's central part, its frontend and backend, and the application installed on mobile devices.
+
+Detailed scope of planned work:
+
+a. Mobile-device component:
+- Design and implement an MMD-compatible application allowing users to browse, sort and filter the catalog of available applications and manage their installation, removal and updates.
+- Design a mechanism for installing the distribution platform on third-party devices in a manner that enables the application to install new applications securely.
+- Design and implement a mechanism protecting users from applications attempting to obtain data fraudulently, particularly a mechanism informing users about dangerous applications and supporting their removal. In accordance with Mudita's company policy, modifications to end users' devices without their consent are not planned, even if they involve removing potentially dangerous or malfunctioning applications.
+- Enable payments for purchased applications/subscriptions.
+- Enable refunds within conditions specified by the developer and platform policy (the Polish bullet ends without a fully expressed noun; the intended meaning is rendered here).
+- Enable creation and management of a user account.
+
+b. Backend component:
+- Develop a semi-automated mechanism for verifying applications uploaded by developers.
+- Create an administration panel for the distribution platform operator, allowing verification and approval of developers, verification and publication of applications, viewing statistics, etc.
+- Integrate payment systems.
+- Enable management of commission policy, in particular varying fees and commissions depending on application type or attained sales thresholds.
+- Manage storage and distribution of applications and application metadata, accounting for the need to serve customers worldwide.
+- Manage user accounts, particularly enabling account creation, modification and deletion; all user purchases will also be stored within the account.
+
+Separate work within this task will also include:
+i. Designing and implementing security architecture, particularly hierarchical signing of applications by developers and the distribution platform administrator, and the process for verifying signatures on the application side.
+ii. Test placement on the distribution platform of applications developed under Task 2.
+
+Editorial note: this specification documents planned functionality, not proof that all functionality is implemented. Its user-consent language is included to preserve the full context of the technical requirements.
