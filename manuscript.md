@@ -299,3 +299,7 @@ The evidence presented here is available for independent examination. The editor
 I would encourage readers to consider what the investigation has uncovered rather than dismiss it on the basis of the tools that made it possible.
 
 *This investigation examines Mudita's published materials and public responses to customers. I have not sought a separate response from the company.*
+
+---
+
+Copyright © 2026 Ally Darling. Original investigative writing licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) to the extent copyright applies and the author holds the rights. Third-party material excluded. See the [licensing notice](https://mudita.review/about.html#licensing).

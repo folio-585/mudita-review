@@ -45,4 +45,8 @@ This repository is independent of Mudita and is not affiliated with the company.
 
 ## Rights
 
-Copyright © 2026 Ally Darling for the original article and website materials. No general redistribution license is granted by this notice. Third-party documents, quotations and software remain subject to their respective rights and applicable licenses.
+Copyright © 2026 Ally Darling. The original investigative writing in the article and accompanying record is licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/), to the extent copyright applies and the author holds the rights. Noncommercial redistribution of unchanged copies is permitted with appropriate attribution and a link to the license. Commercial use and distribution of adaptations require separate permission unless otherwise permitted by law.
+
+Suggested attribution: *Mudita: Big Tech, but Make It Calm*, Ally Darling, [mudita.review](https://mudita.review/), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
+
+Third-party documentary exhibits, quotations, images and other evidence are excluded. Their respective rights and applicable licenses remain unchanged. No separate license is granted for the website code or audio recordings. Copyright exceptions and limitations, including fair use and fair dealing, remain unaffected. See the [licensing notice](https://mudita.review/about.html#licensing).
