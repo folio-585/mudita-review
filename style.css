@@ -62,5 +62,8 @@ article h2.editorial-note{margin-top:3.5rem;font-size:1.35rem}
 
 footer .site-size{flex-basis:100%;font-size:.85em;color:var(--muted)}
 
-/* FAQ-specific additions: permanent links, concise source references. */
-.faq h3 a{color:inherit;text-decoration:none}.faq h3 a:hover,.faq h3 a:focus-visible{text-decoration:underline}.faq h3 a::after{content:" #";font-size:.8em;color:var(--muted);font-weight:400}.faq .sources{font-size:.84rem;color:var(--muted);margin:-.35rem 0 1.2rem}.faq h3:target{border-left:3px solid var(--line);padding-left:.65rem}.top [aria-current=page]{font-weight:700;text-decoration:none}.faq h2:first-child{margin-top:0;border-top:0;padding-top:0}
+/* FAQ-specific additions: concise source references. */
+.faq .sources{font-size:.84rem;color:var(--muted);margin:-.35rem 0 1.2rem}.faq h3:target{border-left:3px solid var(--line);padding-left:.65rem}.top [aria-current=page]{font-weight:700;text-decoration:none}.faq h2:first-child{margin-top:0;border-top:0;padding-top:0}
+
+/* Permanent section links: visible on touchscreens, keyboard-accessible, no script. */
+.heading-link{display:inline-block;color:var(--muted);font-size:.8em;font-weight:400;text-decoration:none;letter-spacing:0;padding:0 .15em;min-width:1.2em;text-align:center}.heading-link:hover,.heading-link:focus-visible{color:var(--link);text-decoration:underline}h4[id]{scroll-margin-top:1rem}@media print{.heading-link{display:none}}
