@@ -2,7 +2,7 @@
 
 **An independent investigation by Ally Darling.** First published December 19, 2026.
 
-[Read the article at mudita.review](https://mudita.review/) · [Investigative Record](https://mudita.review/record.html) · [About](https://mudita.review/about.html)
+[Read the article at mudita.review](https://mudita.review/) · [Timeline of events](https://mudita.review/timeline.html) · [Investigative Record](https://mudita.review/record.html) · [About](https://mudita.review/about.html)
 
 This investigation examines the relationship between Mudita's crowdfunding representations, its publicly funded application distribution project, and the subsequent introduction of InkApps to the Kompakt. It considers consumer choice, software maintenance, commercial distribution, corporate communications and product certification.
 
@@ -14,6 +14,8 @@ This repository is the public companion to the investigation. Its purpose is to 
 | --- | --- |
 | [manuscript.md](manuscript.md) | Current published article in Markdown |
 | [index.html](index.html) | Article as presented on mudita.review |
+| [timeline.html](timeline.html) | How We Got Here: chronological companion to the investigation |
+| [faq.html](faq.html) | Common questions and objections |
 | [record.html](record.html) | Investigative Record: source links, chronology and limitations |
 | [about.html](about.html) | Information about the investigation and website |
 | [style.css](style.css) | Shared website stylesheet |
