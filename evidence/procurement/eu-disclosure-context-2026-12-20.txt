@@ -1,0 +1,16 @@
+Mudita's EU project disclosure — supplemental English context
+mudita.review | December 20, 2026
+AI-assisted English summary of the live Polish disclosure, reviewed December 20, 2026. Not a certified translation or a new historical capture.
+Source: https://mudita.com/pl/projekty-ue/
+
+The project addresses the technical limitations of electronic paper displays, including slow refresh rates. It aims both to adapt existing LCD/OLED applications for E Ink and to support the creation of new ones.
+
+Stage I: Human-computer interaction (HCI) research explores alternatives to conventional touch gestures, including scrolling, pinch-to-zoom, dragging and swiping. Testing includes biofeedback measurements to reduce users' cognitive load.
+
+Stage II: Development of Mudita Mindful Design (MMD) focuses on effective conversion between conventional display and E Ink software environments, with broad compatibility across electronic paper devices.
+
+Stage III: Development work concerns application security and delivery to end-user devices, for developers and consumers, with particular attention to safeguarding users' data against theft.
+
+The two intended outputs are an E Ink application-development toolkit and an integrated Android distribution platform. The stated total project value is PLN 10,809,512.84, including PLN 6,199,164.18 from European Funds. These amounts cover the broader research and development project, not just the store.
+
+Editorial note: The initial December 19 exhibit and selected English translation omitted the intermediate technical discussion. The above supplement covers that context; it is not a reproduction of the entire original page. Readers should consult the linked Polish disclosure for its authoritative wording. The initial exhibit, manifest, translation file, checksums and ZIP remain unchanged for preservation. The original source URL in the exhibit manifest reflects the initial release; the live Investigative Record now links to the Polish-language page.

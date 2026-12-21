@@ -1,6 +1,6 @@
 Funding and project scope
 mudita.review — Investigative Record
-Reference note prepared December 19, 2026. English summary, not a reproduction or certified translation.
+Reference note prepared December 19, 2026; supplemented December 20, 2026. English summary, not a reproduction or certified translation.
 
 Project: FENG.01.01-IP.02-0685/23
 Applicant: Mudita Sp. z o.o.
@@ -11,6 +11,9 @@ Difference: PLN 4,610,348.66, about 42.65% of total project value.
 The difference does not establish a funding shortfall or the origin of the remaining financing.
 
 Mudita describes two outcomes: a development toolkit for E Ink applications and an integrated Android distribution platform. The project encompasses both, so the entire budget must not be attributed to InkApps alone.
+
+For the three research stages and the technical context omitted from the initial selected exhibit, see the December 20 supplementary note:
+https://mudita.review/evidence/procurement/eu-disclosure-context-2026-12-20.txt
 
 The December 19, 2023 procurement notice is identified in the article as a tender for Java/Kotlin development under this project. Its current web viewer requires JavaScript; its original bytes are not included here.
 

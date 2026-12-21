@@ -10,7 +10,7 @@ The public-facing [Investigative Record](https://mudita.review/record.html) is t
 - [Development roadmap comparison](roadmaps/roadmap-comparison.txt)
 - [Complete source index](source-index.csv) (CSV, grouped by article section)
 
-The four text documents are author-prepared reference notes, not original exhibits. Original sources are linked in each note. The [public exhibit release](exhibits/) contains 19 selected visual PDF excerpts, unofficial English translations, a manifest and checksums. [Download all exhibits as a ZIP](https://mudita.review/evidence/public-evidence.zip). Full original captures remain private.
+The four text documents are author-prepared reference notes, not original exhibits. Original sources are linked in each note. The [public exhibit release](exhibits/) contains 19 selected visual PDF excerpts, unofficial English translations, a manifest and checksums. [Download all exhibits as a ZIP](https://mudita.review/evidence/public-evidence.zip). Full original captures remain private. The December 19 exhibit ZIP and its checksums are preserved unchanged. A [December 20 supplemental note](procurement/eu-disclosure-context-2026-12-20.txt) summarizes the additional research context from Mudita's live EU disclosure and is available separately.
 
 ## Release methodology
 
