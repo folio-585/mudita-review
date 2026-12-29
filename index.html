@@ -171,6 +171,32 @@ article .row{position:relative;max-width:none;display:grid;align-items:center;gr
   .row::after{grid-column:3;grid-row:1/3}
   .events article .text{margin:0}
 }
+#options-toggle,.options-label{display:none}
+@media(max-width:650px){
+  .copy{display:block;margin-top:6px}
+  .copy summary{width:100%;min-height:42px;font-size:15px;padding:9px 0}
+  .copy details:nth-child(2) summary::after{display:none}
+  .copy details:nth-child(2) .panel{margin-left:0}
+  .bar{padding:16px 0 0;gap:10px}
+  .bar select{min-height:38px}
+  #options-toggle{display:block;position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+  .options-label{display:flex;gap:9px;align-items:center;min-height:44px;color:var(--blue)}
+  .options-label::before{content:"";width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+  #options-toggle:checked + .options-label::before{transform:translateY(2px) rotate(225deg)}
+  #options-toggle:focus-visible + .options-label{outline:2px solid var(--blue)}
+  #options-toggle:not(:checked) ~ fieldset,
+  #options-toggle:not(:checked) ~ #reader .guide{display:none}
+  #timeline:has(input[name="topic"]:checked:not(#f-1)) .options-label::after{
+    content:"Filtered";margin-left:auto;font:12px var(--mono);color:var(--sub)
+  }
+  fieldset#topics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;gap:6px}
+  #topics span{height:100%;min-height:44px;padding:5px 7px;line-height:1.25}
+  #topics small{margin-left:auto}
+  #topics svg{flex:none}
+  #topics label{min-width:0;overflow-wrap:anywhere}
+  .guide{gap:4px 14px}
+  .guide label,.guide button{min-height:42px;display:flex;align-items:center}
+}
 #sources .sources,.evidence-nav{display:flex;flex-wrap:wrap;gap:7px}
 #sources .sources a,.evidence-nav a{border:1px solid var(--rule);padding:6px 11px;text-decoration:none;font:600 14px/1.5 Arial,sans-serif}
 #sources .sources a:first-child,#sources .sources a:hover,.evidence-nav a:hover{background:var(--pale);border-color:var(--blue)}
@@ -198,9 +224,11 @@ article .row{position:relative;max-width:none;display:grid;align-items:center;gr
 <option value="oldest" selected>Oldest first</option>
 <option value="newest">Newest first</option>
 </select></div>
-<fieldset><legend>Filter by topic</legend><label><input type="radio" name="topic" id="f-1" checked><span>All entries <small>33</small></span></label><label><input type="radio" name="topic" id="f0" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12l6 6v20H6z M18 2v7h6 M10 14h10m-10 5h10m-10 5h6"/></svg>Business plans <small>5</small></span></label><label><input type="radio" name="topic" id="f1" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h6L25 5v20L9 18H3z M9 12v6l3 9H7l-2-9m23-6v6"/></svg>Sales &amp; marketing <small>8</small></span></label><label><input type="radio" name="topic" id="f2" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2a10 10 0 1 1-.01 0 M10 21l-1 8 6-3 6 3-1-8 M10 12l3 3 6-6"/></svg>Certification <small>3</small></span></label><label><input type="radio" name="topic" id="f3" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h12q3 0 3 3v20q0 3-3 3H9q-3 0-3-3V5q0-3 3-3 M12 5h6M14 25h2 M15 10v9m-4-4 4 4 4-4"/></svg>Phone updates <small>6</small></span></label><label><input type="radio" name="topic" id="f4" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h10v10H3z M18 3h10v10H18z M3 18h10v10H3z M18 23h10m-5-5v10"/></svg>InkApps <small>11</small></span></label></fieldset>
+<input type="checkbox" id="options-toggle" aria-controls="topics actions" autocomplete="off">
+<label for="options-toggle" class="options-label">Timeline options</label>
+<fieldset id="topics"><legend>Filter by topic</legend><label><input type="radio" name="topic" id="f-1" checked><span>All entries <small>33</small></span></label><label><input type="radio" name="topic" id="f0" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12l6 6v20H6z M18 2v7h6 M10 14h10m-10 5h10m-10 5h6"/></svg>Business plans <small>5</small></span></label><label><input type="radio" name="topic" id="f1" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h6L25 5v20L9 18H3z M9 12v6l3 9H7l-2-9m23-6v6"/></svg>Sales &amp; marketing <small>8</small></span></label><label><input type="radio" name="topic" id="f2" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2a10 10 0 1 1-.01 0 M10 21l-1 8 6-3 6 3-1-8 M10 12l3 3 6-6"/></svg>Certification <small>3</small></span></label><label><input type="radio" name="topic" id="f3" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h12q3 0 3 3v20q0 3-3 3H9q-3 0-3-3V5q0-3 3-3 M12 5h6M14 25h2 M15 10v9m-4-4 4 4 4-4"/></svg>Phone updates <small>6</small></span></label><label><input type="radio" name="topic" id="f4" ><span><svg aria-hidden="true" viewBox="0 0 31 31" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h10v10H3z M18 3h10v10H18z M3 18h10v10H3z M18 23h10m-5-5v10"/></svg>InkApps <small>11</small></span></label></fieldset>
 <form id="reader" autocomplete="off">
-<div class="guide" role="group" aria-label="Timeline controls">
+<div class="guide" id="actions" role="group" aria-label="Timeline controls">
 <input type="radio" name="view" id="view-compact" checked hidden>
 <input type="radio" name="view" id="view-keys"><label for="view-keys" class="key-example">Expand key dates</label>
 <button type="reset" class="key-example" form="reset-keys">Expand key dates</button>
