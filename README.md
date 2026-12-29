@@ -2,7 +2,7 @@
 
 **A project by Ailis Darling.** The original investigation was first published December 19, 2026.
 
-[Consumer timeline](https://mudita.review/) · [Original investigation and audio](https://mudita.review/original.html) · [Timeline of events](https://mudita.review/timeline.html) · [Investigative Record](https://mudita.review/record.html) · [About](https://mudita.review/about.html)
+[Consumer timeline](https://mudita.review/) · [Investigative record](https://mudita.review/record.html) · [Original investigation and audio](https://mudita.review/#archive)
 
 This investigation examines the relationship between Mudita's crowdfunding representations, its publicly funded application distribution project, and the subsequent introduction of InkApps to the Kompakt. It considers consumer choice, software maintenance, commercial distribution, corporate communications and product certification.
 
@@ -14,13 +14,10 @@ This repository is the public companion to the investigation. Its purpose is to 
 | --- | --- |
 | [manuscript.md](manuscript.md) | Original investigation in Markdown |
 | [index.html](index.html) | Current consumer timeline |
-| [original.html](original.html) | Original article and audio |
-| [timeline.html](timeline.html) | How We Got Here: chronological companion to the investigation |
-| [faq.html](faq.html) | Common questions and objections |
 | [record.html](record.html) | Investigative Record: source links, chronology and limitations |
-| [about.html](about.html) | Information about the investigation and website |
-| [style.css](style.css) | Shared website stylesheet |
 | [evidence/](evidence/) | Documentary exhibit index and release methodology |
+
+The [archived investigation](https://github.com/folio-585/mudita-review/blob/003f688e05413c737e506f8f730f00e9f2f02f1b/manuscript.md) is preserved at a fixed revision. The former article, timeline, FAQ and About addresses redirect to the homepage. The audio files remain available in [MP3](https://mudita.review/audio/mudita-big-tech-but-make-it-calm.mp3) and [M4B](https://mudita.review/audio/mudita-big-tech-but-make-it-calm.m4b).
 
 ## Documentary evidence
 
@@ -54,4 +51,4 @@ Copyright © 2026 Ally Darling. The original investigative writing in the articl
 
 Suggested attribution: *Mudita: Big Tech, but Make It Calm*, Ally Darling, [mudita.review](https://mudita.review/), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
-Third-party documentary exhibits, quotations, images and other evidence are excluded. Their respective rights and applicable licenses remain unchanged. No separate license is granted for the website code or audio recordings. Copyright exceptions and limitations, including fair use and fair dealing, remain unaffected. See the [licensing notice](https://mudita.review/about.html#licensing).
+Third-party documentary exhibits, quotations, images and other evidence are excluded. Their respective rights and applicable licenses remain unchanged. No separate license is granted for the website code or audio recordings. Copyright exceptions and limitations, including fair use and fair dealing, remain unaffected. See the [licensing notice](https://mudita.review/#licensing).
