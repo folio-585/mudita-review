@@ -1,8 +1,8 @@
-# Mudita: Big Tech, but Make It Calm
+# Before you buy the Mudita Kompakt
 
-**An independent investigation by Ally Darling.** First published December 19, 2026.
+**A project by Ailis Darling.** The original investigation was first published December 19, 2026.
 
-[Read the article at mudita.review](https://mudita.review/) · [Timeline of events](https://mudita.review/timeline.html) · [Investigative Record](https://mudita.review/record.html) · [About](https://mudita.review/about.html)
+[Consumer timeline](https://mudita.review/) · [Original investigation and audio](https://mudita.review/original.html) · [Timeline of events](https://mudita.review/timeline.html) · [Investigative Record](https://mudita.review/record.html) · [About](https://mudita.review/about.html)
 
 This investigation examines the relationship between Mudita's crowdfunding representations, its publicly funded application distribution project, and the subsequent introduction of InkApps to the Kompakt. It considers consumer choice, software maintenance, commercial distribution, corporate communications and product certification.
 
@@ -12,8 +12,9 @@ This repository is the public companion to the investigation. Its purpose is to 
 
 | Path | Contents |
 | --- | --- |
-| [manuscript.md](manuscript.md) | Current published article in Markdown |
-| [index.html](index.html) | Article as presented on mudita.review |
+| [manuscript.md](manuscript.md) | Original investigation in Markdown |
+| [index.html](index.html) | Current consumer timeline |
+| [original.html](original.html) | Original article and audio |
 | [timeline.html](timeline.html) | How We Got Here: chronological companion to the investigation |
 | [faq.html](faq.html) | Common questions and objections |
 | [record.html](record.html) | Investigative Record: source links, chronology and limitations |
@@ -37,7 +38,7 @@ The website consists of plain HTML and CSS. No build system, JavaScript, externa
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000/` in a browser. The dark mode control uses CSS and does not persist across page loads.
+Open `http://localhost:8000/` in a browser.
 
 ## Corrections and editorial responsibility
 
@@ -46,6 +47,8 @@ The author welcomes specific, evidence-supported corrections. The article includ
 This repository is independent of Mudita and is not affiliated with the company.
 
 ## Rights
+
+The consumer timeline and revised investigative record are credited to Ailis Darling. The original investigation retains its original byline.
 
 Copyright © 2026 Ally Darling. The original investigative writing in the article and accompanying record is licensed under [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/), to the extent copyright applies and the author holds the rights. Noncommercial redistribution of unchanged copies is permitted with appropriate attribution and a link to the license. Commercial use and distribution of adaptations require separate permission unless otherwise permitted by law.
 
