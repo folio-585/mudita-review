@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="description" content="Explore the original documents, archived exhibits and source notes behind the Mudita Kompakt investigation.">
-<title>Investigative record | Before you buy the Mudita Kompakt</title><link rel="icon" type="image/png" sizes="32x32" href="downward-dog.png">
+<title>Investigative record | Mudita Stole My Phone</title><link rel="icon" type="image/png" sizes="32x32" href="investigator.png">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--paper:#181b1c;--ink:#edeee7;--blue:#97d1ea;--sub:#bec7c5;--rule:#39454e;--pale:#252d30}
-body{background:var(--paper);color:var(--ink);width:90%;max-width:1100px;margin:auto;font:17px/1.55 Arial,Helvetica,sans-serif;overflow-wrap:anywhere}
+body{background:var(--paper);color:var(--ink);width:90%;max-width:880px;margin:auto;font:17px/1.55 Arial,Helvetica,sans-serif;overflow-wrap:anywhere}
 a,summary{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover,summary:hover{text-decoration:underline}
 header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
@@ -38,9 +38,144 @@ footer{margin-top:32px}
 .site-footer strong{color:var(--ink);font:600 14px monospace}
 .footer-links{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 16px;margin-top:6px}
 
+
+@media screen{
+ body{position:relative;--rail-width:clamp(12px,2vw,24px);--rail-gap:clamp(10px,2vw,24px)}
+ body::before,body::after{
+   content:"";position:absolute;pointer-events:none;top:16px;bottom:24px;
+   width:var(--rail-width);
+   background:radial-gradient(circle,#97d1ea66 .85px,transparent 1.2px) right top/6px 8px;
+   border-right:1px solid #97d1ea45;
+   mask-image:linear-gradient(to right,transparent,#000),linear-gradient(transparent,#000 54px,#000 calc(100% - 54px),transparent);
+   mask-composite:intersect;
+ }
+ body::before{right:calc(100% - 0px + var(--rail-gap))}
+ body::after{left:calc(100% - 0px + var(--rail-gap));transform:scaleX(-1)}
+ @media(max-width:650px){
+   body::before,body::after{width:1px;border:0;background:#97d1ea38;mask-image:linear-gradient(transparent,#000 40px,#000 calc(100% - 40px),transparent)}
+   body{--rail-gap:2.5vw}
+ }
+}
+@media screen{
+ body{--ink:#d2e6ed;--sub:#aec3cc;--rule:#526972;--pale:#223036}
+ body>header{border-bottom:1px dashed var(--blue);padding-bottom:12px;flex-wrap:wrap}
+ .imprint{font:bold 16px monospace;letter-spacing:-.05em;color:var(--blue)}
+ .cover{container-type:inline-size;display:grid;grid-template-columns:61% 39%;align-items:center;margin:20px 0 12px}
+ .cover img{width:100%;height:auto;image-rendering:auto}
+ #topics input:checked+span,.events .milestone .row .ref{color:var(--paper);background:var(--blue)}
+ #topics input:checked+span small{color:inherit}
+ .events article{border:1px solid #415158;border-radius:0}
+ .events article.milestone{border-color:var(--blue);background:#1e292e;box-shadow:3px 3px #547887}
+ .events .row .ref{border:1px solid var(--blue);padding:2px 5px;font-weight:bold}
+ .bar h2,#about h2,#sources h2{font-family:monospace;letter-spacing:-.06em}
+}
+@media screen and (max-width:650px){
+ .cover{display:block;text-align:center}
+ .cover img{width:min(70%,240px);margin-top:12px}
+}
+@media screen{
+ body .site-footer{margin-top:0}
+ .imprint:before{content:"";display:inline-block;width:10px;height:16px;vertical-align:-3px;border:2px solid;margin-right:9px;background:linear-gradient(currentColor,currentColor) center 12px/4px 2px no-repeat;box-shadow:3px 3px #476372}
+ #timeline #topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ #topics label{min-width:0}
+ #timeline #topics span{display:flex;align-items:center;justify-content:flex-start;white-space:normal;text-align:left;gap:4px;line-height:1.26;padding:1px 9px 1px 1px;text-wrap:balance;font-size:17px}
+ #topics span:before{content:"";flex:none;width:96px;height:96px;background:currentColor;mask:var(--sprites) var(--pos,0 0)/300% 200% no-repeat;image-rendering:auto}
+ #topics #f0+span{--pos:50% 0}
+ #topics #f1+span{--pos:100% 0}
+ #topics #f2+span{--pos:0 100%}
+ #topics #f3+span{--pos:50% 100%}
+ #topics #f4+span{--pos:100% 100%}
+ #topics span small{margin-left:auto;font:15px monospace}
+ #topics label:hover span{border-color:var(--blue);box-shadow:2px 2px #547887}
+ #topics legend{font: bold 15px monospace;color:var(--blue)}
+ .events .row .ref{box-shadow:2px 2px #476372}
+ .events article.milestone{background:linear-gradient(90deg,#97d1ea12,transparent 12%,transparent 88%,#97d1ea12),#1e292e}
+ .bar h2:before,#sources h2:before,#about h2:before{content:"";display:inline-block;width:12px;height:18px;background:var(--blue);margin-right:10px;clip-path:polygon(0 0,33% 0,33% 20%,66% 20%,66% 40%,100% 40%,100% 60%,66% 60%,66% 80%,33% 80%,33% 100%,0 100%)}
+}
+@media screen and (max-width:880px){
+ #timeline #topics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #timeline #topics span{font-size:16px;gap:4px;padding:2px 6px 2px 2px}
+ #topics span:before{width:84px;height:84px}
+}
+@media screen and (max-width:580px){
+ #timeline #topics span{flex-direction:column;justify-content:start;text-align:center;position:relative;padding:2px 4px 8px}
+ #topics span small{position:absolute;right:7px;top:5px;font-size:14px}
+ .bar h2:before{display:none}
+}
+.scene{float:right;width:22%;max-width:186px;height:auto;margin:0 0 16px 26px}
+aside{display:flow-root}.evidence-nav{clear:both}
+@media screen{
+ body{--arrow:polygon(0 0,20% 0,20% 33%,40% 33%,40% 66%,60% 66%,60% 33%,80% 33%,80% 0,100% 0,100% 33%,80% 33%,80% 66%,60% 66%,60% 100%,40% 100%,40% 66%,20% 66%,20% 33%,0 33%)}
+ body>header{border:0;background:repeating-linear-gradient(90deg,#97d1ea88 0 3px,transparent 3px 6px) bottom/100% 2px no-repeat}
+ main>h1,.bar h2,aside h2,main>h2{text-shadow:2px 2px #385465}
+ main>h1,main>h2{font-family:monospace;color:var(--ink);text-wrap:balance}
+ main>h1{font-size:clamp(25px,4vw,40px);letter-spacing:-.065em}
+ .events{background:repeating-linear-gradient(#83b5ca 0 4px,transparent 4px 7px) center/2px 100% no-repeat}
+ .events article,.events article.milestone,.exhibit{
+  --edge:#465960;border:none;outline-offset:5px;
+  box-shadow:inset 0 0 0 1px var(--edge),inset 3px 0 var(--edge),inset -3px 0 var(--edge);
+  clip-path:polygon(0 6px,3px 6px,3px 3px,6px 3px,6px 0,calc(100% - 6px) 0,calc(100% - 6px) 3px,calc(100% - 3px) 3px,calc(100% - 3px) 6px,100% 6px,100% calc(100% - 6px),calc(100% - 3px) calc(100% - 6px),calc(100% - 3px) calc(100% - 3px),calc(100% - 6px) calc(100% - 3px),calc(100% - 6px) 100%,6px 100%,6px calc(100% - 3px),3px calc(100% - 3px),3px calc(100% - 6px),0 calc(100% - 6px))}
+ .events article:not(.milestone){box-shadow:inset 0 0 0 1px var(--edge)}
+ .events article.milestone{--edge:#82bcd5;background-color:#1e292e}
+ .events .milestone::before,.events .milestone::after{border-radius:0;width:10px;height:8px;background:var(--blue)}
+ .events article:is(:hover,:focus-within),.exhibit:is(:hover,:focus-within,[open]){--edge:var(--blue)}
+ .events .row::after,.exhibit summary::before{width:15px;height:9px;border:0;background:var(--blue);clip-path:var(--arrow)}
+ .events .row .descriptor{font:600 13px/1.4 monospace}
+ .events .row .ref{box-shadow:2px 2px #486775}
+ .events .text{border-top:1px dashed var(--rule);padding-top:12px}
+ .guide{justify-content:center;gap:8px}
+ .guide label,.guide button,.evidence-nav a,#sources .sources a{border:1px solid #597684;box-shadow:2px 2px #364952;padding:6px 10px;border-radius:0}
+ .guide :is(label,button):hover,.evidence-nav a:hover,#sources .sources a:hover{background:var(--blue);color:var(--paper);text-decoration:none}
+ .exhibit{margin:9px 0;padding:0 16px;background-color:#1e2528}
+ .exhibit[open],.exhibit:has(:target){box-shadow:inset 0 0 0 1px var(--blue),inset 4px 0 var(--blue)}
+ .exhibit summary{list-style:none;position:relative;padding-right:25px}
+ .exhibit summary::-webkit-details-marker{display:none}
+ .exhibit summary::before{content:"";position:absolute;right:0;top:20px}
+ .exhibit[open] summary::before{transform:rotate(180deg)}
+ .exhibit p{margin-left:0}
+ .exhibit summary:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+}
+@media(max-width:650px){
+ .scene{float:none;display:block;width:136px;margin:0 auto 14px}
+ .guide{gap:6px}
+ .guide label,.guide button,.guide .key-example{font-size:13px;padding:6px 4px}
+}
+.scene[src]{object-fit:contain;height:auto;max-height:184px;width:auto;max-width:23%}@media(max-width:650px){.scene[src]{max-width:140px;max-height:140px}}
+#about .scene[src]{width:23%;max-width:196px;max-height:none}@media(max-width:650px){#about .scene[src]{width:156px;max-width:100%}}
+ .closing-quote{clear:both;max-width:750px;margin:28px auto 42px;display:grid;grid-template-columns:42px minmax(0,1fr);gap:12px 20px;text-align:left}
+.closing-quote svg{width:100%;height:auto;color:var(--blue);margin-top:5px}
+.closing-quote blockquote{border:0;margin:0;padding:0;color:var(--ink);font:clamp(17px,2.1vw,20px)/1.5 Arial,Helvetica,sans-serif;text-wrap:pretty}
+.closing-quote figcaption{grid-column:2;color:var(--sub);font:14px/1.5 Arial,Helvetica,sans-serif}
+.closing-quote strong{color:var(--blue);font:700 15px/1.5 monospace}
+.closing-quote time{display:block;margin-top:4px;font:13px/1.5 monospace}
+@media(max-width:600px){
+ .closing-quote{grid-template-columns:24px minmax(0,1fr);gap:10px 12px;margin:16px auto 30px}
+}
+@media screen{
+ #timeline .events article{
+  border:1px solid var(--rule);border-radius:0;clip-path:none;
+  background:var(--paper);box-shadow:none
+ }
+ #timeline .events article.milestone{background:#1e292e;border-color:var(--blue)}
+ #timeline .events article:is(:hover,:focus-within){border-color:var(--blue)}
+ #timeline .events .milestone::before,#timeline .events .milestone::after{content:none}
+}
+.cover h1{margin:0;min-width:0;position:relative}
+.cover h1 svg{display:block;width:100%;height:auto}
+.cover h1 span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media print{.cover h1 svg{display:none}.cover h1 span{position:static;clip-path:none;white-space:normal}}
+.cover .subtitle{font:400 clamp(17px,2.35cqw,21px)/1.35 Arial,Helvetica,sans-serif;margin:16px 0 0;text-wrap:balance;color:var(--ink)}
+.cover .subtitle em{font-weight:700;color:var(--blue)}
+@media(max-width:650px){.cover .subtitle{margin:14px auto 0;max-width:34ch}}
+.copy .panel blockquote{margin:1em 0;padding:0 0 0 1em;border-left:2px solid var(--rule)}
+.copy .panel blockquote p{margin:.35em 0;text-align:left;hyphens:manual}
+.copy .panel blockquote p+p{font-size:.9em}
+.copy .panel blockquote+blockquote{margin-top:-.35em}
+.copy .panel hr{margin:1.6em 0;border:0;border-top:1px solid var(--rule)}
+.events .stamp .descriptor svg{width:16px;height:16px;fill:currentColor;shape-rendering:crispEdges}
 </style></head>
-<body id="top"><header><a class="home" href="index.html">Before you buy the Mudita Kompakt</a><nav><a href="index.html#timeline">Timeline</a><a href="index.html#sources">Evidence</a><a href="index.html#about">About</a></nav></header>
-<main><h1>Investigative record</h1>
+<body id="top"><header><a class="home" href="index.html">Mudita Stole My Phone</a><nav><a href="index.html#timeline">Timeline</a><a href="index.html#sources">Evidence</a><a href="index.html#about">About</a></nav></header>
+<main><img class="scene" alt="" src="data:image/png;base64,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"><h1>Investigative record</h1>
 <p>The source lists below follow the sections of the <a href="https://github.com/folio-585/mudita-review/blob/003f688e05413c737e506f8f730f00e9f2f02f1b/manuscript.md">original investigation</a>.</p>
 <p>Use this page to examine the evidence behind the investigation. Start with the principal documents below, or find sources by article section. You do not need a GitHub account or any special software.</p>
 <nav class="evidence-nav" aria-label="Record contents"><a href="#key-documents">Key documents</a> <a href="#documentary-exhibits">Documentary exhibits</a> <a href="#reading-guides">Downloadable reading guides</a> <a href="#all-sources">All sources</a> <a href="#method">Method and limitations</a></nav>
@@ -116,15 +251,24 @@ footer{margin-top:32px}
 <li><a href="https://forum.mudita.com/t/16572/45" rel="noreferrer">Kiciński on stock app updates and browsers</a><span class="host">forum.mudita.com</span></li>
 <li><a href="https://forum.mudita.com/t/16385" rel="noreferrer">Initial MuditaOS K 2.0 feedback discussion</a><span class="host">forum.mudita.com</span></li>
 <li><a href="https://web.archive.org/web/20261128090023/https://mudita.com/products/phones/mudita-kompakt-roadmap/upcoming-updates/" rel="noreferrer">Roadmap capture — November 28, 2026</a><span class="host">web.archive.org · Archived page</span></li></ul></details>
-<details><summary>InkApps and existing customers (12)</summary><ul class="source-list">
+<details><summary>InkApps and existing customers (21)</summary><ul class="source-list">
 <li><a href="https://forum.mudita.com/t/16382/1" rel="noreferrer">November 18, 2026 rollout announcement</a><span class="host">forum.mudita.com</span></li>
 <li><a href="https://mudita.com/mudita-inkapps/" rel="noreferrer">InkApps product page and Mudita Score</a><span class="host">mudita.com</span></li>
 <li><a href="https://forum.mudita.com/t/how-to-disable-inkapps-on-the-mudita-kompakt-with-adb/16408" rel="noreferrer">Community ADB disabling instructions</a><span class="host">forum.mudita.com</span></li>
 <li><a href="https://forum.mudita.com/t/16548/2" rel="noreferrer">Mudita&#39;s warning about unofficial app removal</a><span class="host">forum.mudita.com</span></li>
-<li><a href="https://forum.mudita.com/t/15488/12" rel="noreferrer">September 14 acknowledgment of removal request</a><span class="host">forum.mudita.com</span></li>
-<li><a href="https://forum.mudita.com/t/16074/25" rel="noreferrer">October 29 confirmation of no supported uninstall</a><span class="host">forum.mudita.com</span></li>
-<li><a href="https://forum.mudita.com/t/16074/26" rel="noreferrer">Customer explains why sideloading friction mattered</a><span class="host">forum.mudita.com</span></li>
-<li><a href="https://forum.mudita.com/t/16287/9" rel="noreferrer">November 10 acknowledgment of customers&#39; boundaries</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/15488/8" rel="noreferrer">September 14 · Owner asks to make InkApps opt-in</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/15488/12" rel="noreferrer">September 14 · Mudita agrees to ask its team</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/19" rel="noreferrer">October 27 · Owner asks to preserve the extra steps for installing apps</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/20" rel="noreferrer">October 28 · Owner bought the phone to avoid an app store</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/22" rel="noreferrer">October 28 · Mudita asks the October 27 poster what they want to remove</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/23" rel="noreferrer">October 28 · Owner specifies the entire store</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/25" rel="noreferrer">October 29 · Mudita confirms no uninstall option in settings</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/26" rel="noreferrer">October 30 · Owner explains why sideloading mattered</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/27" rel="noreferrer">October 30 · Mudita suggests staying on the old software</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/28" rel="noreferrer">October 31 · Owner asks about rollback</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16074/29" rel="noreferrer">November 2 · Mudita confirms rollback is unavailable</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16287/1" rel="noreferrer">November 9 · Why some owners need firm limits</a><span class="host">forum.mudita.com</span></li>
+<li><a href="https://forum.mudita.com/t/16287/9" rel="noreferrer">November 10 · Mudita acknowledges those limits</a><span class="host">forum.mudita.com</span></li>
 <li><a href="https://forum.mudita.com/t/16572/68" rel="noreferrer">Kiciński on proceeding despite anticipated objections</a><span class="host">forum.mudita.com</span></li>
 <li><a href="https://forum.mudita.com/t/16572/55" rel="noreferrer">Customer requests refund, downgrade or removal</a><span class="host">forum.mudita.com</span></li>
 <li><a href="https://forum.mudita.com/t/16572/64" rel="noreferrer">Kiciński on the ecosystem and removal</a><span class="host">forum.mudita.com</span></li>
@@ -175,9 +319,14 @@ footer{margin-top:32px}
 <h2 id="record-updates">Record updates <a class="heading-link" href="#record-updates" aria-label="Permalink to this heading" title="Copy link to this heading">#</a></h2><p><strong>December 20, 2026:</strong> Added a supplementary English summary of the research stages and technical context omitted from the original EU project disclosure excerpt, and corrected the exhibit's source link to the Polish-language page. The initial PDFs, selected translations, manifest, checksums and ZIP are preserved unchanged. The supplement is separate from that initial archive and reflects the live disclosure reviewed on December 20.</p>
 <h2 id="public-repository">Public repository <a class="heading-link" href="#public-repository" aria-label="Permalink to this heading" title="Copy link to this heading">#</a></h2><p>The <a href="https://github.com/folio-585/mudita-review" rel="noreferrer">public GitHub repository</a> contains the article, website source and public evidence materials. You can also download the repository as a <a href="https://github.com/folio-585/mudita-review/archive/refs/heads/main.zip" rel="noreferrer">ZIP file</a> without using Git. All reading guides and source links are accessible directly on this page.</p>
 
-</main><footer class="site-footer">
+</main><figure class="closing-quote">
+<svg aria-hidden="true" viewBox="0 0 21 16" fill="currentColor" shape-rendering="crispEdges"><path d="M6 0H10V3H7V5H5V7H9V16H0V6H2V3H4V1H6Z M17 0H21V3H18V5H16V7H20V16H11V6H13V3H15V1H17Z"/></svg>
+<blockquote cite="https://forum.mudita.com/t/16572/68">With InkApps and Google Calendar synchronization, we were aware that some users might not be happy about these additions. However, we saw more benefits than disadvantages, so we decided to introduce them.</blockquote>
+<figcaption><strong>Michał Kiciński</strong>, founder of Mudita, <a href="https://mycompanypolska.pl/artykul/ledwie-po-trzydziestce-i-juz-po-6-mld-zl-majatku-tak-ai-stworzyla-nowych-miliarderow-z-polski/21879" title="Wprost estimated his wealth at 2.45 billion Polish złoty">member of the billionaire class</a><time datetime="2026-12-04"><a href="https://forum.mudita.com/t/16572/68">4 December 2026</a></time></figcaption>
+</figure>
+<footer class="site-footer">
 <div id="licensing">© 2026 Ailis Darling · Original writing licensed under <a rel="license noreferrer" href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>. Third-party material is excluded.</div>
-<div>Both pages total <strong>161.3 kB</strong> uncompressed, including styles and the favicon. Audio and evidence downloads are separate.</div>
+<div>Both pages total <strong>250.6 kB</strong> uncompressed, including styles and the favicon. Audio and evidence downloads are separate.</div>
 <div>This site uses no JavaScript, cookies, analytics or external fonts. External sites have their own privacy practices.</div>
 <div class="footer-links"><a href="https://github.com/folio-585/mudita-review/commits/">Published revision history</a><a href="#top">Back to top ↑</a></div>
 </footer>
